@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b1115" />
+    <meta name="description" content="Практическая мастерская электроники: Arduino, микроконтроллеры, роботы, IoT и другие технологии — понятными шагами." />
+    <title>Плата — мастерская сложных технологий</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="#top" aria-label="Плата — на главную">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span>плата<span class="brand-period">.</span></span>
+        </a>
+        <nav class="main-nav" aria-label="Основная навигация">
+          <a href="#tracks">Обучение</a>
+          <a href="#boards">Каталог плат</a>
+          <a href="#lab">Практика</a>
+          <a href="#projects">Проекты</a>
+        </nav>
+        <div class="header-actions">
+          <span class="online-indicator"><i></i> Мастерская открыта</span>
+          <a class="button button-small button-outline" href="#tracks">Начать учиться <span aria-hidden="true">↗</span></a>
+        </div>
+        <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
+      </header>
+
+      <main id="top">
+        <section class="hero section-wrap">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="eyebrow-line"></span> ПРАКТИЧЕСКАЯ МАСТЕРСКАЯ ТЕХНОЛОГИЙ</div>
+            <h1>Сложные вещи.<br /><span>Понятно и руками.</span></h1>
+            <p class="hero-description">Arduino, электроника, роботы и умные устройства. Разбирайся в технологиях через проекты — от первого светодиода до собственной системы.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#tracks">Выбрать свой маршрут <span aria-hidden="true">↘</span></a>
+              <a class="text-link" href="#boards">Изучить платы <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="hero-note"><span class="tiny-avatars"><b>И</b><b>А</b><b>М</b></span><span><strong>Учи на практике</strong><br />теория сразу становится проектом</span></div>
+          </div>
+          <div class="hero-visual" aria-label="Иллюстрация платы Arduino на рабочем столе">
+            <div class="visual-grid"></div>
+            <div class="visual-label visual-label-top"><span class="live-dot"></span> WORKSHOP / 001</div>
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <svg class="uno-board" viewBox="0 0 500 360" role="img" aria-label="Стилизованная плата микроконтроллера">
+              <defs>
+                <linearGradient id="pcb" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1b7770"/><stop offset="1" stop-color="#12524f"/></linearGradient>
+                <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d9ded4"/><stop offset="1" stop-color="#929e99"/></linearGradient>
+                <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="24" stdDeviation="18" flood-color="#020707" flood-opacity=".48"/></filter>
+              </defs>
+              <g transform="rotate(-7 250 180)" filter="url(#shadow)">
+                <path d="M104 61h263a18 18 0 0 1 18 18v197a18 18 0 0 1-18 18H104a18 18 0 0 1-18-18V79a18 18 0 0 1 18-18Z" fill="url(#pcb)" stroke="#67b6a0" stroke-width="2"/>
+                <path d="M88 111h-24v109h24" fill="#b9c8bd" stroke="#76857e" stroke-width="3"/>
+                <path d="M102 80h54v28h-54z" fill="#d8ded4"/><path d="M102 86h47v16h-47z" fill="#a9b8b1"/>
+                <rect x="180" y="107" width="112" height="106" rx="8" fill="#1b292a" stroke="#5e7970" stroke-width="2"/>
+                <rect x="191" y="118" width="90" height="84" rx="3" fill="#293638"/>
+                <path d="M175 120h-13m13 12h-13m13 12h-13m13 12h-13m13 12h-13m13 12h-13m117-60h13m-13 12h13m-13 12h13m-13 12h13m-13 12h13m-13 12h13M198 102V92m12 10V92m12 10V92m12 10V92m12 10V92m12 10V92m-60 121v10m12-10v10m12-10v10m12-10v10m12-10v10m12-10v10" stroke="#9bac9f" stroke-width="4"/>
+                <text x="208" y="165" fill="#bac8bc" font-size="18" font-family="monospace">ATmega</text><text x="227" y="187" fill="#879993" font-size="12" font-family="monospace">328P</text>
+                <rect x="321" y="102" width="40" height="48" rx="4" fill="#273333" stroke="#688178"/><path d="M326 112h30m-30 8h30m-30 8h30m-30 8h30" stroke="#84988d" stroke-width="2"/>
+                <circle cx="326" cy="190" r="13" fill="#283431" stroke="#779084" stroke-width="2"/><circle cx="326" cy="190" r="6" fill="#c6ad6e"/>
+                <rect x="104" y="161" width="30" height="54" rx="4" fill="#172625" stroke="#69887d"/><path d="M109 170h20m-20 7h20m-20 7h20m-20 7h20m-20 7h20m-20 7h20" stroke="#9daa9d" stroke-width="2"/>
+                <circle cx="143" cy="249" r="9" fill="#ddd3a1"/><circle cx="143" cy="249" r="5" fill="#fff1a3"/>
+                <path d="M170 240h18v21h-18zm27 0h18v21h-18zm27 0h18v21h-18zm27 0h18v21h-18zm27 0h18v21h-18z" fill="#d0b363" stroke="#6c6146" stroke-width="2"/>
+                <path d="M160 240v21m27-21v21m27-21v21m27-21v21m27-21v21m27-21v21" stroke="#e0d39a" stroke-width="2"/>
+                <text x="325" y="230" fill="#d2e2cd" font-size="20" font-weight="700" font-family="monospace">UNO</text><text x="325" y="249" fill="#9fb8a8" font-size="9" font-family="monospace">REV 3</text>
+                <circle cx="110" cy="81" r="5" fill="#b5c8b8"/><circle cx="361" cy="81" r="5" fill="#b5c8b8"/><circle cx="110" cy="276" r="5" fill="#b5c8b8"/><circle cx="361" cy="276" r="5" fill="#b5c8b8"/>
+                <path d="M137 116h27v18m0 0h12m-49 58h16v32h19m126-52h19v18h19m-74 61h42v-20h24" fill="none" stroke="#75ad97" stroke-opacity=".55" stroke-width="2"/>
+              </g>
+            </svg>
+            <div class="pin-card"><span class="pin-icon">⌁</span><span><small>МИКРОКОНТРОЛЛЕР</small><strong>Arduino Uno</strong></span><span class="pin-arrow">↗</span></div>
+            <div class="floating-chip chip-code"><span class="code-dot"></span> setup() <span class="code-brace">{ }</span></div>
+            <div class="visual-label visual-label-bottom">45° 00' 00" N &nbsp; / &nbsp; IDEAS IN PROGRESS</div>
+          </div>
+        </section>
+
+        <section class="metrics section-wrap" aria-label="О мастерской">
+          <div class="metric"><strong>12<span>+</span></strong><small>плат в каталоге</small></div>
+          <div class="metric"><strong>48</strong><small>практических уроков</small></div>
+          <div class="metric"><strong>09</strong><small>учебных направлений</small></div>
+          <div class="metric metric-note"><span class="metric-spark">✳</span><span>Сначала собираем.<br /><b>Потом понимаем, как это работает.</b></span></div>
+        </section>
+
+        <section class="section-wrap tracks-section" id="tracks">
+          <div class="section-heading">
+            <div><div class="eyebrow"><span class="eyebrow-line"></span> С ЧЕГО НАЧАТЬ</div><h2>Выбери свой маршрут<span class="accent">.</span></h2></div>
+            <p>Не нужно знать всё сразу. Начни с интересной темы, а навыки вырастут вместе с проектами.</p>
+          </div>
+          <div class="track-grid">
+            <article class="track-card track-featured" data-search="arduino микроконтроллеры код платы uno nano mega программирование">
+              <div class="track-topline"><span class="track-number">01 / ОСНОВА</span><span class="track-icon">⌘</span></div>
+              <h3>Arduino<br />и микроконтроллеры</h3>
+              <p>Подключай компоненты, пиши код и оживляй свои идеи.</p>
+              <div class="track-meta"><span>12 уроков</span><span class="meta-dot"></span><span>от 0 до проекта</span></div>
+              <button class="card-arrow" data-course="arduino" aria-label="Открыть маршрут Arduino">↗</button>
+              <div class="featured-line"></div>
+            </article>
+            <article class="track-card" data-search="электроника схемы резисторы датчики пайка напряжение">
+              <div class="track-topline"><span class="track-number">02 / ФУНДАМЕНТ</span><span class="track-icon icon-orange">⌁</span></div>
+              <h3>Электроника<br />без загадок</h3>
+              <p>Ток, напряжение, схемы и компоненты — на реальных примерах.</p>
+              <div class="track-meta"><span>8 уроков</span><span class="meta-dot"></span><span>база и практика</span></div>
+              <button class="card-arrow" data-course="electronics" aria-label="Открыть маршрут по электронике">↗</button>
+            </article>
+            <article class="track-card" data-search="робототехника роботы моторы servo управление автоматизация">
+              <div class="track-topline"><span class="track-number">03 / ДВИЖЕНИЕ</span><span class="track-icon icon-blue">⊙</span></div>
+              <h3>Роботы<br />и автоматика</h3>
+              <p>Сенсоры, моторы и алгоритмы для устройств, которые действуют.</p>
+              <div class="track-meta"><span>10 уроков</span><span class="meta-dot"></span><span>собери робота</span></div>
+              <button class="card-arrow" data-course="robotics" aria-label="Открыть маршрут по робототехнике">↗</button>
+            </article>
+            <article class="track-card" data-search="iot интернет вещей wifi esp32 умный дом сеть облако">
+              <div class="track-topline"><span class="track-number">04 / СВЯЗЬ</span><span class="track-icon icon-purple">⌁</span></div>
+              <h3>IoT и умные<br />устройства</h3>
+              <p>Подключай датчики к сети и создавай полезные устройства.</p>
+              <div class="track-meta"><span>9 уроков</span><span class="meta-dot"></span><span>Wi-Fi · ESP32</span></div>
+              <button class="card-arrow" data-course="iot" aria-label="Открыть маршрут по интернету вещей">↗</button>
+            </article>
+          </div>
+          <div class="more-topics"><span>А ещё:</span><a href="#projects">3D-печать</a><b>·</b><a href="#projects">компьютерное зрение</a><b>·</b><a href="#projects">радиосвязь</a><b>·</b><a href="#projects">собственные платы</a></div>
+        </section>
+
+        <section class="board-section" id="boards">
+          <div class="section-wrap">
+            <div class="section-heading board-heading">
+              <div><div class="eyebrow"><span class="eyebrow-line"></span> СПРАВОЧНИК</div><h2>Найди свою плату<span class="accent">.</span></h2></div>
+              <p>От первой Arduino до беспроводных и мощных платформ. Сравнивай и выбирай под задачу.</p>
+            </div>
+            <div class="board-tools">
+              <div class="filter-tabs" role="group" aria-label="Фильтр плат">
+                <button class="filter-tab active" data-filter="all">Все платы <span>12</span></button>
+                <button class="filter-tab" data-filter="arduino">Arduino</button>
+                <button class="filter-tab" data-filter="wireless">Wi-Fi и IoT</button>
+                <button class="filter-tab" data-filter="advanced">Продвинутые</button>
+              </div>
+              <label class="search-box"><span aria-hidden="true">⌕</span><input id="site-search" type="search" placeholder="Найти плату или тему" autocomplete="off" /><kbd>/</kbd></label>
+            </div>
+            <div class="board-grid" id="board-grid">
+              <article class="board-card" data-kind="arduino" data-search="arduino uno r3 новичок классика светодиод макетная плата">
+                <div class="board-art art-uno"><div class="mini-usb"></div><div class="mini-chip">AT<br /><small>328P</small></div><div class="mini-ports"></div><span class="art-label">UNO</span><i class="screw screw-a"></i><i class="screw screw-b"></i></div>
+                <div class="board-card-info"><div class="board-name-line"><h3>Arduino Uno R3</h3><span class="level-pill">НАЧАЛО</span></div><p>Первая плата для обучения, прототипов и большинства базовых проектов.</p><div class="board-specs"><span>ATmega328P</span><span>14 цифровых I/O</span></div><button class="board-link" data-board="uno">О плате <span>→</span></button></div>
+              </article>
+              <article class="board-card" data-kind="arduino" data-search="arduino nano компактная макетная плата atmega328p">
+                <div class="board-art art-nano"><div class="mini-usb nano-usb"></div><div class="mini-chip nano-chip">328P</div><div class="nano-pins"></div><span class="art-label">NANO</span></div>
+                <div class="board-card-info"><div class="board-name-line"><h3>Arduino Nano</h3><span class="level-pill">КОМПАКТНАЯ</span></div><p>Всё необходимое для прототипа в маленьком формате.</p><div class="board-specs"><span>ATmega328P</span><span>33 × 18 мм</span></div><button class="board-link" data-board="nano">О плате <span>→</span></button></div>
+              </article>
+              <article class="board-card" data-kind="arduino advanced" data-search="arduino mega 2560 много выводов большие проекты моторы память">
+                <div class="board-art art-mega"><div class="mini-usb"></div><div class="mega-chip">MEGA<br /><small>2560</small></div><div class="mega-ports"></div><span class="art-label">MEGA</span><i class="screw screw-a"></i><i class="screw screw-b"></i></div>
+                <div class="board-card-info"><div class="board-name-line"><h3>Arduino Mega 2560</h3><span class="level-pill level-amber">БОЛЬШЕ I/O</span></div><p>Для сложных сборок, где много датчиков, экранов и модулей.</p><div class="board-specs"><span>ATmega2560</span><span>54 цифровых I/O</span></div><button class="board-link" data-board="mega">О плате <span>→</span></button></div>
+              </article>
+              <article class="board-card" data-kind="arduino advanced" data-search="arduino leonardo usb клавиатура мышь hid atmega32u4">
+                <div class="board-art art-leo"><div class="mini-usb"></div><div class="mini-chip leo-chip">32U4</div><div class="mini-ports"></div><span class="art-label">LEO</span></div>
+                <div class="board-card-info"><div class="board-name-line"><h3>Arduino Leonardo</h3><span class="level-pill">USB · HID</span></div><p>Умеет работать с компьютером как клавиатура или мышь.</p><div class="board-specs"><span>ATmega32U4</span><span>USB напрямую</span></div><button class="board-link" data-board="leonardo">О плате <span>→</span></button></div>
+              </article>
+              <article class="board-card" data-kind="wireless" data-search="esp32 wifi bluetooth iot беспроводная плата dual core">
+                <div class="board-art art-esp"><div class="esp-antenna"></div><div class="esp-chip">ESP32</div><div class="esp-pins"></div><span class="art-label">Wi-Fi</span></div>
+                <div class="board-card-info"><div class="board-name-line"><h3>ESP32 DevKit</h3><span class="level-pill level-blue">БЕСПРОВОДНАЯ</span></div><p>Wi-Fi и Bluetooth для умного дома, IoT и сетевых устройств.</p><div class="board-specs"><span>Xtensa · 2 ядра</span><span>Wi-Fi + BLE</span></div><button class="board-link" data-board="esp32">О плате <span>→</span></button></div>
+              </article>
+              <article class="board-card" data-kind="wireless advanced" data-search="arduino nano 33 ble sense датчики bluetooth tiny machine learning">
+                <div class="board-art art-sense"><div class="sense-chip">nRF<br /><small>52840</small></div><div class="sensor-dot"></div><div class="sense-pins"></div><span class="art-label">SENSE</span></div>
+                <div class="board-card-info"><div class="board-name-line"><h3>Nano 33 BLE Sense</h3><span class="level-pill level-blue">СЕНСОРЫ</span></div><p>Bluetooth LE, встроенные датчики и эксперименты с TinyML.</p><div class="board-specs"><span>nRF52840</span><span>сенсоры на борту</span></div><button class="board-link" data-board="sense">О плате <span>→</span></button></div>
+              </article>
+              <article class="board-card" data-kind="arduino" data-search="arduino uno r4 wifi renesas ra4m1 esp32 s3 wifi bluetooth matrix led">
+                <div class="board-art art-r4w"><div class="mini-usb"></div><div class="mini-chip">RA4<br /><small>M1</small></div><div class="mini-ports"></div><span class="art-label">UNO R4 WiFi</span><span class="wifi-mark">⌁</span><i class="screw screw-a"></i><i class="screw screw-b"></i></div>
+                <div class="board-card-info"><div class="board-name-line"><h3>Arduino Uno R4 WiFi</h3><span class="level-pill level-blue">Wi-Fi</span></div><p>Мощнее классического Uno: Wi-Fi, Bluetooth и LED-матрица.</p><div class="board-specs"><span>RA4M1 · 48 MHz</span><span>ESP32-S3</span></div><button class="board-link" data-board="uno-r4-wifi">О плате <span>→</span></button></div>
+              </article>
+              <article class="board-card" data-kind="arduino advanced" data-search="arduino uno r4 minima renesas ra4m1 48 mhz usb c analog dac">
+                <div class="board-art art-r4m"><div class="mini-usb"></div><div class="mini-chip">RA4<br /><small>M1</small></div><div class="mini-ports"></div><span class="art-label">UNO R4 MINIMA</span><i class="screw screw-a"></i><i class="screw screw-b"></i></div>
+                <div class="board-card-info"><div class="board-name-line"><h3>Arduino Uno R4 Minima</h3><span class="level-pill">32-БИТ</span></div><p>Современная вычислительная мощность в знакомом формате Uno.</p><div class="board-specs"><span>RA4M1 · 48 MHz</span><span>12-битный DAC</span></div><button class="board-link" data-board="uno-r4-minima">О плате <span>→</span></button></div>
+              </article>
+              <article class="board-card" data-kind="arduino advanced" data-search="arduino due arm cortex m3 sam3x8e 84 mhz 3.3v большие проекты">
+                <div class="board-art art-due"><div class="mini-usb"></div><div class="mega-chip">SAM3X<br /><small>ARM M3</small></div><div class="mega-ports"></div><span class="art-label">DUE</span><i class="screw screw-a"></i><i class="screw screw-b"></i></div>
+                <div class="board-card-info"><div class="board-name-line"><h3>Arduino Due</h3><span class="level-pill level-amber">32-БИТ</span></div><p>ARM-плата для задач, которым нужны скорость и память.</p><div class="board-specs"><span>Cortex-M3 · 84 MHz</span><span>логика 3.3 V</span></div><button class="board-link" data-board="due">О плате <span>→</span></button></div>
+              </article>
+              <article class="board-card" data-kind="wireless" data-search="arduino nano esp32 wifi bluetooth ble esp32 s3 компактная">
+                <div class="board-art art-nanoesp"><div class="mini-usb nano-usb"></div><div class="esp-chip">ESP32-S3</div><div class="nano-pins"></div><span class="art-label">NANO ESP32</span></div>
+                <div class="board-card-info"><div class="board-name-line"><h3>Arduino Nano ESP32</h3><span class="level-pill level-blue">Wi-Fi · BLE</span></div><p>Знакомый Nano с беспроводной связью и мощным ESP32-S3.</p><div class="board-specs"><span>ESP32-S3</span><span>USB-C</span></div><button class="board-link" data-board="nano-esp32">О плате <span>→</span></button></div>
+              </article>
+              <article class="board-card" data-kind="wireless" data-search="arduino mkr wifi 1010 iot samd21 nina w102 secure element умный дом">
+                <div class="board-art art-mkr"><div class="mini-usb"></div><div class="mini-chip">SAMD<br /><small>21</small></div><div class="mkr-radio">NINA</div><div class="mini-ports"></div><span class="art-label">MKR WiFi 1010</span></div>
+                <div class="board-card-info"><div class="board-name-line"><h3>Arduino MKR WiFi 1010</h3><span class="level-pill level-blue">IoT</span></div><p>Низкое энергопотребление и защищённая связь для IoT-устройств.</p><div class="board-specs"><span>SAMD21</span><span>Wi-Fi + BLE</span></div><button class="board-link" data-board="mkr-wifi">О плате <span>→</span></button></div>
+              </article>
+              <article class="board-card" data-kind="wireless advanced" data-search="arduino giga r1 wifi stm32h747 dual core cortex m7 m4 bluetooth wifi usb c">
+                <div class="board-art art-giga"><div class="mini-usb"></div><div class="mega-chip">STM32<br /><small>H747</small></div><div class="mega-ports"></div><span class="art-label">GIGA R1 WiFi</span><span class="wifi-mark">⌁</span></div>
+                <div class="board-card-info"><div class="board-name-line"><h3>Arduino GIGA R1 WiFi</h3><span class="level-pill level-amber">МОЩНАЯ</span></div><p>Два ядра, много входов и встроенная беспроводная связь.</p><div class="board-specs"><span>STM32H747</span><span>Wi-Fi + BLE</span></div><button class="board-link" data-board="giga">О плате <span>→</span></button></div>
+              </article>
+            </div>
+            <div class="search-empty" id="search-empty" hidden>Ничего не нашлось. Попробуй название платы, тему или технологию.</div>
+            <div class="catalog-footnote"><span class="footnote-mark">i</span> В каталоге — популярные платы для обучения и прототипов. Перед покупкой сверяй ревизию и характеристики с документацией производителя.</div>
+          </div>
+        </section>
+
+        <section class="lab-section section-wrap" id="lab">
+          <div class="lab-copy">
+            <div class="eyebrow"><span class="eyebrow-line"></span> МАЛЕНЬКИЙ ЭКСПЕРИМЕНТ</div>
+            <h2>Код становится<br />понятнее, когда<br /><span class="accent">что-то происходит.</span></h2>
+            <p>Программа управляет выводом платы. Нажми кнопку и отправь сигнал — так работает первая программа для Arduino.</p>
+            <div class="lab-step"><span class="step-number">01</span><span><b>Настрой вывод</b><small>Объяви пин светодиода выходом</small></span></div>
+            <div class="lab-step"><span class="step-number">02</span><span><b>Подай сигнал</b><small>HIGH включает, LOW выключает</small></span></div>
+          </div>
+          <div class="lab-console">
+            <div class="console-header"><div class="window-dots"><i></i><i></i><i></i></div><span>blink.ino</span><span class="console-status"><i></i> готово</span></div>
+            <div class="console-content">
+              <div class="code-lines" aria-label="Пример кода Arduino">
+                <div><span class="line-no">01</span><code><span class="code-purple">int</span> led = <span class="code-orange">13</span>;</code></div>
+                <div><span class="line-no">02</span><code></code></div>
+                <div><span class="line-no">03</span><code><span class="code-purple">void</span> <span class="code-yellow">setup</span>() {</code></div>
+                <div><span class="line-no">04</span><code>&nbsp; pinMode(led, <span class="code-yellow">OUTPUT</span>);</code></div>
+                <div><span class="line-no">05</span><code>}</code></div>
+                <div><span class="line-no">06</span><code></code></div>
+                <div><span class="line-no">07</span><code><span class="code-purple">void</span> <span class="code-yellow">loop</span>() {</code></div>
+                <div class="code-active"><span class="line-no">08</span><code>&nbsp; digitalWrite(led, <span class="code-green">HIGH</span>); <span class="cursor"></span></code></div>
+                <div><span class="line-no">09</span><code>&nbsp; delay(<span class="code-orange">1000</span>);</code></div>
+                <div><span class="line-no">10</span><code>&nbsp; digitalWrite(led, <span class="code-pink">LOW</span>);</code></div>
+                <div><span class="line-no">11</span><code>&nbsp; delay(<span class="code-orange">1000</span>);</code></div>
+                <div><span class="line-no">12</span><code>}</code></div>
+              </div>
+              <div class="simulator">
+                <div class="sim-top"><span>СИМУЛЯТОР ПИНА 13</span><span class="sim-voltage" id="sim-voltage">0.0 V</span></div>
+                <div class="sim-scene"><div class="sim-wire"></div><div class="sim-led" id="sim-led"><span></span></div><span class="sim-label">LED</span></div>
+                <button class="run-button" id="run-sim"><span class="play-icon">▶</span><span id="run-label">Запустить сигнал</span><kbd>RUN</kbd></button>
+                <p class="sim-hint" id="sim-hint">Нажми кнопку, чтобы подать HIGH на пин 13</p>
+              </div>
+            </div>
+            <div class="console-footer"><span><i class="footer-led"></i> Arduino Uno</span><span>C++ &nbsp;·&nbsp; 9600 baud</span></div>
+          </div>
+        </section>
+
+        <section class="projects-section" id="projects">
+          <div class="section-wrap">
+            <div class="section-heading project-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> СДЕЛАЙ СВОИМИ РУКАМИ</div><h2>Знания, которые работают<span class="accent">.</span></h2></div><a class="text-link" href="#tracks">Все практикумы <span>→</span></a></div>
+            <div class="project-grid">
+              <article class="project-card project-thermo" data-search="термометр датчик температура lcd экран электроника">
+                <div class="project-art thermo-art"><div class="thermo-shell"><div class="thermo-screen"><strong>23.6</strong><small>°C</small><span>ROOM TEMP</span></div><div class="thermo-buttons"><i></i><i></i><i></i></div></div><span class="art-orbit orbit-a"></span><span class="art-orbit orbit-b"></span></div>
+                <div class="project-info"><span class="project-tag">ЭЛЕКТРОНИКА · 45 МИН</span><h3>Комнатный термометр</h3><p>Сними показания датчика и выведи температуру на экран.</p><button class="project-open" data-course="thermometer">Открыть проект <span>→</span></button></div>
+              </article>
+              <article class="project-card project-rover" data-search="робот машинка rover моторы ультразвуковой датчик робототехника">
+                <div class="project-art rover-art"><div class="rover-body"><div class="rover-eye eye-left"></div><div class="rover-eye eye-right"></div><div class="rover-sensor"></div><div class="rover-wheel wheel-left"></div><div class="rover-wheel wheel-right"></div><div class="rover-trail"></div></div><span class="rover-spark">✳</span></div>
+                <div class="project-info"><span class="project-tag">РОБОТОТЕХНИКА · 2 ЧАСА</span><h3>Робот объезжает препятствия</h3><p>Пусть сенсор видит путь, а моторы находят объезд.</p><button class="project-open" data-course="rover">Открыть проект <span>→</span></button></div>
+              </article>
+              <article class="project-card project-plant" data-search="умный горшок растения влажность почва iot полив датчик">
+                <div class="project-art plant-art"><div class="plant-sun"></div><div class="plant-pot"><div class="plant-stem"></div><i class="leaf leaf-left"></i><i class="leaf leaf-right"></i><div class="plant-soil"></div></div><div class="plant-signal">↗ <span>42%</span></div></div>
+                <div class="project-info"><span class="project-tag">IoT · 1.5 ЧАСА</span><h3>Умный помощник для растений</h3><p>Измеряй влажность почвы и узнавай, когда пора полить.</p><button class="project-open" data-course="plant">Открыть проект <span>→</span></button></div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="next-section section-wrap">
+          <div class="next-icon">↗</div><div><span class="eyebrow">ЛЮБОПЫТСТВО — ХОРОШАЯ ТОЧКА СТАРТА</span><h2>Твоя первая идея уже ждёт.</h2><p>Выбери маршрут и преврати интерес к технологиям в настоящее умение.</p></div><a class="button button-primary" href="#tracks">Начать с нуля <span>→</span></a>
+        </section>
+      </main>
+
+      <footer class="footer section-wrap">
+        <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>плата<span class="brand-period">.</span></span></a>
+        <span>Практическая мастерская сложных технологий.</span>
+        <div class="footer-links"><a href="#tracks">Обучение</a><a href="#boards">Платы</a><a href="#lab">Лаборатория</a></div>
+        <span class="footer-copy">Собрано с любопытством © 2026</span>
+      </footer>
+    </div>
+
+    <dialog class="lesson-dialog" id="lesson-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" aria-label="Закрыть">×</button>
+      <div class="dialog-eyebrow"><span class="eyebrow-line"></span><span id="dialog-kicker">УЧЕБНЫЙ МАРШРУТ</span></div>
+      <h2 id="dialog-title">Заголовок</h2>
+      <p class="dialog-description" id="dialog-description"></p>
+      <pre class="dialog-example" id="dialog-example" hidden></pre>
+      <div class="dialog-progress"><span id="dialog-progress-text">0 / 0 уроков</span><div><i id="dialog-progress-bar"></i></div></div>
+      <div class="dialog-lessons" id="dialog-lessons"></div>
+      <button class="button button-primary dialog-start" id="dialog-start">Отметить урок завершённым <span>→</span></button>
+      <p class="dialog-progress-note" id="dialog-progress-note">Прогресс сохранится в этом браузере.</p>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
